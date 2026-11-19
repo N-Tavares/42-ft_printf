@@ -6,7 +6,7 @@
 #    By: nunda-si <nunda-si@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/18 22:51:28 by nunda-si          #+#    #+#              #
-#    Updated: 2026/11/18 22:53:16 by nunda-si         ###   ########.fr        #
+#    Updated: 2026/11/18 23:25:42 by nunda-si         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -15,7 +15,7 @@ NAME = libftprintf.a
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
 
-SCR = ft_ptrinf.c ft_printf_conv.c
+SCR = ft_printf.c ft_printf_conv.c
 
 OBJS = ${SCR:.c=.o}
 

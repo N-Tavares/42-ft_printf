@@ -6,13 +6,11 @@
 /*   By: nunda-si <nunda-si@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 21:48:12 by nunda-si          #+#    #+#             */
-/*   Updated: 2026/11/18 22:50:00 by nunda-si         ###   ########.fr       */
+/*   Updated: 2026/11/19 19:35:18 by nunda-si         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "ft_printf.h"
-#include <__stdarg_va_list.h>
-#include <stdarg.h>
 
 static int	ft_conversion(va_list ap, const char format)
 {
@@ -46,9 +44,9 @@ int	ft_printf(const char *str, ...)
 	while (*str)
 	{
 		if (*str == '%' && *(str + 1))
-			check += ft_conversion(ap,*(++str));
+			check = ft_conversion(ap,*(++str));
 		else
-			check += ft_putchar(*str);
+			check = ft_putchar(*str);
 		if (check == -1)
 		{
 			va_end(ap);
