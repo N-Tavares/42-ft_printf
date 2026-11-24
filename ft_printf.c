@@ -6,7 +6,7 @@
 /*   By: nunda-si <nunda-si@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 21:48:12 by nunda-si          #+#    #+#             */
-/*   Updated: 2026/11/19 19:35:18 by nunda-si         ###   ########.fr       */
+/*   Updated: 2026/11/24 22:04:04 by nunda-si         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,3 +58,34 @@ int	ft_printf(const char *str, ...)
 	va_end(ap);
 	return (len);
 }
+/*
+#include <stdio.h>
+int main(void)
+{
+	ft_printf("Character: %c\n", 'c');
+	printf("Character: %c\n", 'c');
+
+	ft_printf("String: %s\n", "Nunda-si");
+	printf("String: %s\n", "Nunda-si");
+
+	ft_printf("Integer: %i\n", -42);
+	printf("Integer: %i\n", -42);
+
+	ft_printf("Unsigned int: %u\n", 42);
+	printf("Unsigend int: %u\n", 42);
+
+	ft_printf("hex: %x\n", 255);
+	printf("hex: %x\n", 255);
+
+	ft_printf("HEX: %X\n", 255);
+	printf("HEX: %X\n", 255);
+
+	ft_printf("Pointer: %p\n", NULL);
+	printf("Pointer:%p\n", NULL);
+
+	ft_printf("Percent: %%\n");
+	printf("Percent: %%\n");
+
+	return (0);
+}
+*/
