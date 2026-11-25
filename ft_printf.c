@@ -6,7 +6,7 @@
 /*   By: nunda-si <nunda-si@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 21:48:12 by nunda-si          #+#    #+#             */
-/*   Updated: 2026/11/24 22:04:04 by nunda-si         ###   ########.fr       */
+/*   Updated: 2026/11/25 20:09:17 by nunda-si         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -62,6 +62,7 @@ int	ft_printf(const char *str, ...)
 #include <stdio.h>
 int main(void)
 {
+
 	ft_printf("Character: %c\n", 'c');
 	printf("Character: %c\n", 'c');
 
@@ -85,7 +86,7 @@ int main(void)
 
 	ft_printf("Percent: %%\n");
 	printf("Percent: %%\n");
-
+	
 	return (0);
 }
 */
