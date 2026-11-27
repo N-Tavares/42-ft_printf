@@ -1,4 +1,4 @@
-*This project has been created as part of the 42 curriculum by <login>.*
+*This project has been created as part of the 42 curriculum by nunda-si.*
 
 # ft_printf 🖨️
 
@@ -121,5 +121,9 @@ Percent: %
 
 ## Resources
 
+**References**
 - `man 3 printf`, `man 3 stdarg`, `man 2 write`
+
+**Use of AI**
 - AI was used as a peer-learning assistant to understand `<stdarg.h>`, review code and suggest edge cases. The code itself was written by me.
+- Used for troubleshooting during testing and compilation.
