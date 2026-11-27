@@ -9,8 +9,8 @@ My own version of C's `printf`, built from scratch for the 42 curriculum.
 `ft_printf` prints text to the screen, just like `printf`. You give it a message with special markers (like `%d`) and the values that should replace them:
 
 ```c
-ft_printf("Hello, %s! You are %d years old.\n", "Nuno", 25);
-// Hello, Nuno! You are 25 years old.
+ft_printf("Hello, %s! You are a student of %d.\n", "Nuno", 42);
+// Hello, Nuno! You are a student of 42.
 ```
 
 It returns how many characters it printed (or `-1` if something went wrong), exactly like the original.
