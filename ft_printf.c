@@ -6,7 +6,7 @@
 /*   By: nunda-si <nunda-si@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 21:48:12 by nunda-si          #+#    #+#             */
-/*   Updated: 2026/11/25 20:09:17 by nunda-si         ###   ########.fr       */
+/*   Updated: 2026/11/27 14:29:52 by nunda-si         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -81,11 +81,15 @@ int main(void)
 	ft_printf("HEX: %X\n", 255);
 	printf("HEX: %X\n", 255);
 
+	int i = 42;
+	ft_printf("Pointer: %p\n", &i);
+	printf("Pointer: %p\n", &i);
+	
 	ft_printf("Pointer: %p\n", NULL);
-	printf("Pointer:%p\n", NULL);
+	printf("Pointer: %p\n", NULL);
 
-	ft_printf("Percent: %%\n");
-	printf("Percent: %%\n");
+	ft_printf("Percent: %i%%\n", i);
+	printf("Percent: %i%%\n", i);
 	
 	return (0);
 }
